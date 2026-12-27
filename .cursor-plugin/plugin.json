@@ -1,0 +1,20 @@
+{
+  "name": "canaryslip",
+  "version": "1.0.0",
+  "description": "Canaryslip makes PDF invoices, receipts and quotes for software apps. An agent sends the sender, customer and items as JSON. It gets back a finished PDF with a link. The link opens without a key for 7 days. Totals, tax and currency format are handled. Long lists split across pages. Amounts are whole numbers in the smallest currency unit, so 4900 is $49.00. To turn a quote into an invoice, send the same data with the invoice template. The hosted MCP server uses an API key. The API also has Node.js and Python libraries and webhooks. In the API, a retry with the same Idempotency-Key does not make a duplicate. Errors name the field and the fix. You can sign up from the terminal. It does not convert HTML to PDF, fill PDF forms or issue government e-invoices. Price: Free is $0 for 100 live documents a month, with no card. Starter is $19 a month for 2,000. Growth is $79 a month for 15,000. Test documents are unlimited and have a watermark. There are no extra charges. The company says this",
+  "author": {
+    "name": "Canaryslip"
+  },
+  "homepage": "https://canaryslip.online",
+  "license": "MIT",
+  "keywords": [
+    "JSON to PDF invoice",
+    "invoice PDF API",
+    "generate PDF invoices",
+    "PDF receipt after a Stripe payment",
+    "create a quote as a PDF",
+    "turn a quote into an invoice",
+    "add invoice PDFs to my app"
+  ],
+  "logo": "assets/logo.svg"
+}
